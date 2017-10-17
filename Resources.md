@@ -9,7 +9,11 @@
 * [jsbin](https://github.com/jsbin/jsbin)
 * [Godot Engine](https://godotengine.org/)
 
-## Relevant/interesting art resources
+## Relevant/interesting open source art resources
 
 * [Krita](https://krita.org/en/) (painting program)
 * [Open Game Art](https://opengameart.org/)
+
+## Other game creation tools (not necessarily open source)
+
+* https://rpgmaker.net/engines/
