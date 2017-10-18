@@ -18,7 +18,7 @@ _To do: Fill in the blanks below_
 * **Local storage capacity:** 🚫 [Problematic](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Browser_storage_limits_and_eviction_criteria#Storage_limits).
 * **Ease of development/releases:** ✅ As easy as any SPA.
 * **Vendor lock-in:** ✅ None!
-* **Asset serving:**: 🚫 [Data URIs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Data_URIs) work as a hack, but don't lend themselves to any sort of practical reuse
+* **Asset serving:** 🚫 [Data URIs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Data_URIs) work as a hack, but don't lend themselves to any sort of practical reuse
 
 ## Verdict:
 
