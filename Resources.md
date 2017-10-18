@@ -8,6 +8,7 @@
 * [web-maker](https://github.com/chinchang/web-maker)
 * [jsbin](https://github.com/jsbin/jsbin)
 * [Godot Engine](https://godotengine.org/)
+* [EasyRPG](https://easyrpg.org/)
 
 ## Relevant/interesting open source art resources
 
