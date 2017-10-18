@@ -15,10 +15,12 @@ _To do: Fill in the blanks below_
 
 ## Standard in-browser SPA
 
-* **Local storage capacity:**
-* **Ease of development/releases:**
-* **Vendor lock-in:**
-* **Asset serving:**
+* **Local storage capacity:** https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Browser_storage_limits_and_eviction_criteria#Storage_limits
+* **Ease of development/releases:** As easy as any SPA.
+* **Vendor lock-in:** None!
+* **Asset serving:**: [Data URIs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Data_URIs) work as a hack, but don't lend themselves to any sort of practical reuse
+
+*The local storage and asset management constraints this platform creates make this a nonstarter*.
 
 ## Electron app
 
