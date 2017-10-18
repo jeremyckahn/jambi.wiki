@@ -10,18 +10,7 @@
 
 ## Target platform
 
-Options:
-
-* Standard in-browser SPA
-* Electron app
-* Google Chrome App
-
-A few things to consider in making this decision:
-
-* Local storage capacity
-* Ease of development/releases
-* Vendor lock-in
-* Ultimately JambiUI should be implemented as a generic component that can be integrated into a variety of HTML5-based platforms
+See https://github.com/jeremyckahn/jambi/wiki/Target-platform-research
 
 ## CSS organization
 
