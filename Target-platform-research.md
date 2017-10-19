@@ -35,9 +35,6 @@ The local storage and asset management constraints this platform creates make th
 * **Vendor lock-in:**
 * **Asset serving:**
 
-## Google Chrome App
+## ~Google Chrome App~
 
-* **Local storage capacity:**
-* **Ease of development/releases:**
-* **Vendor lock-in:**
-* **Asset serving:**
+[lol nevermind it's a dead platform](https://blog.chromium.org/2016/08/from-chrome-apps-to-web.html)
