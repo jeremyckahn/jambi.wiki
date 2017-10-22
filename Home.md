@@ -2,6 +2,8 @@
 
 The goal of Jambi is to make game development approachable, collaborative, and open.
 
+## Roadmap
+
 The first step of this involves creating a sort of "[CodePen](https://codepen.io/) for [Phaser](https://phaser.io/)" application.  In other words, an application that simplifies code editing and asset management, but streamlined for Phaser game development.  This application will be self-contained and not interact with external services.  It will be called **JambiUI**.
 
 The second step involves creating a platform to support JambiUI.  This will be an external service that JambiUI uses as a means to store the assets created and managed by users.  This will be fully integrated into the JambiUI user experience.  This component is not yet named and may build upon [Undertow](https://github.com/jeremyckahn/undertow).
