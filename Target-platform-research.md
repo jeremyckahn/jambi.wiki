@@ -11,8 +11,6 @@ Considerations:
 * Vendor lock-in
 * Asset serving
 
-_To do: Fill in the blanks below_
-
 ## Standard in-browser SPA
 
 * **Local storage capacity:** ⛔️ [Problematic](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Browser_storage_limits_and_eviction_criteria#Storage_limits).
@@ -30,11 +28,15 @@ The local storage and asset management constraints this platform creates make th
 
 ## Electron app
 
-* **Local storage capacity:**
-* **Ease of development/releases:**
-* **Vendor lock-in:**
-* **Asset serving:**
+* **Local storage capacity:** ✅ Limited only by the user's hard disk space.
+* **Ease of development/releases:** ⚠️ It's a little more work to deal with native app shells in general (large amounts of boilerplate development assets, necessary automation), but nothing that can't be managed with enough scripting.  It looks like [Electron provides a robust system](https://electron.atom.io/docs/api/auto-updater/) for managing auto-updates.
+* **Vendor lock-in:** ⚠️ This option makes Jambi dependent on Electron's interfaces, as well as inevitable quirks of supporting target environments (Mac/Windows/Linux).  It make sense to only support one OS in the short term.
+* **Asset serving:** ✅ Electron can run Node modules, which gives us a great many options for local asset serving.
 
 ## ~Google Chrome App~
 
 [lol nevermind it's a dead platform](https://blog.chromium.org/2016/08/from-chrome-apps-to-web.html)
+
+### Verdict
+
+[Electron](https://electron.atom.io/) wins; even if by default because it's the only viable option! 🙌
