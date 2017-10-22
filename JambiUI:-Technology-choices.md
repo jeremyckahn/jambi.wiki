@@ -10,7 +10,7 @@
 
 ## Target platform
 
-See https://github.com/jeremyckahn/jambi/wiki/Target-platform-research
+[JambiUI will be an Electron app](https://github.com/jeremyckahn/jambi/wiki/Target-platform-research#verdict-1).
 
 ## CSS organization
 
