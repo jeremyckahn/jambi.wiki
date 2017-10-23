@@ -20,7 +20,8 @@ Options:
 * Centralized Sass files
 * Styles packaged with their respective components (like [Stylie](https://github.com/jeremyckahn/stylie/tree/master/scripts/components))
 
-## Project starters
+## Project boilerplates
 
 * https://github.com/chentsulin/electron-react-boilerplate
+* https://github.com/sindresorhus/electron-boilerplate
 * https://github.com/jeremyckahn/modern-js-project
