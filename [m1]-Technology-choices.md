@@ -19,3 +19,8 @@ Options:
 * [CSS-in-JS](https://medium.freecodecamp.org/css-in-javascript-the-future-of-component-based-styling-70b161a79a32)
 * Centralized Sass files
 * Styles packaged with their respective components (like [Stylie](https://github.com/jeremyckahn/stylie/tree/master/scripts/components))
+
+## Project starters
+
+* https://github.com/chentsulin/electron-react-boilerplate
+* https://github.com/jeremyckahn/modern-js-project
