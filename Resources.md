@@ -7,6 +7,7 @@
 
 * [web-maker](https://github.com/chinchang/web-maker)
 * [jsbin](https://github.com/jsbin/jsbin)
+* [Phaser Editor](https://github.com/boniatillo-com/PhaserEditor)
 * [Godot Engine](https://godotengine.org/)
 * [EasyRPG](https://easyrpg.org/)
 
