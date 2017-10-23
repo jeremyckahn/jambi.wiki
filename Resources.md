@@ -18,3 +18,7 @@
 ## Other game creation tools (not necessarily open source)
 
 * https://rpgmaker.net/engines/
+
+## Handy development tools
+
+* [Pencil](http://pencil.evolus.vn/)
