@@ -8,3 +8,7 @@ m1 includes the following:
 - [ ] Conform to all of the [m1 technology choices](https://github.com/jeremyckahn/jambi/wiki/%5Bm1%5D-Technology-choices)
 - [ ] Run stably on OS X; optionally on Windows and Linux if it's not too challenging
 - [ ] Open source release on Github
+
+## Defining success
+
+m1 is considered successful when Jambi is capable of authoring a simple game (roughly as complex as Pong) and exporting it as a playable, standalone application.
