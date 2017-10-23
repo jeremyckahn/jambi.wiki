@@ -3,6 +3,10 @@
 * [Phaser Sandbox](https://phaser.io/sandbox)
 * [Awesome Phaser](https://github.com/Raiper34/awesome-phaser)
 
+## Electron
+
+* [Awesome Electron](https://github.com/sindresorhus/awesome-electron)
+
 ## IDEs/prior art
 
 * [web-maker](https://github.com/chinchang/web-maker)
