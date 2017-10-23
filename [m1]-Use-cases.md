@@ -9,11 +9,11 @@ TODO: Come up with use cases that define how users might use Jambi.
 
 ## Use case: Starting a game project
 
-__A developer wants to start a new game project._
+_A developer wants to start a new game project._
 
-A developer downloads the Jambi app and runs it
-They create a new game project by selecting "Create new Game" from the app menu
-A new game project is scaffolded out for them with key Phaser files created and wired up
+* A developer downloads the Jambi app and runs it
+* They create a new game project by selecting "Create new Game" from the app menu
+* A new game project is scaffolded out for them with key Phaser files created and wired up
 
 ## Use case: Editing a game project
 
