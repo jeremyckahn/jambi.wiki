@@ -37,6 +37,15 @@ The local storage and asset management constraints this platform creates make th
 
 [lol nevermind it's a dead platform](https://blog.chromium.org/2016/08/from-chrome-apps-to-web.html)
 
+## Atom Plugin (à la [Nuclide](https://nuclide.io/))
+
+* **Local storage capacity:** _TODO: Fill this out_
+* **Ease of development/releases:** _TODO: Fill this out_
+* **Vendor lock-in:** _TODO: Fill this out_
+* **Asset serving:** _TODO: Fill this out_
+
 ### Verdict
 
-[Electron](https://electron.atom.io/) wins; even if by default because it's the only viable option! 🙌
+~[Electron](https://electron.atom.io/) wins; even if by default because it's the only viable option! 🙌~
+
+Update: Electron is great, but we might be able to speed things up quite a bit by implementing Jambi as an Atom plugin.  More research to come!
