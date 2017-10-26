@@ -37,15 +37,13 @@ The local storage and asset management constraints this platform creates make th
 
 [lol nevermind it's a dead platform](https://blog.chromium.org/2016/08/from-chrome-apps-to-web.html)
 
-## Atom Plugin (à la [Nuclide](https://nuclide.io/))
+## Atom plugin (à la [Nuclide](https://nuclide.io/))
 
-* **Local storage capacity:** _TODO: Fill this out_
-* **Ease of development/releases:** _TODO: Fill this out_
-* **Vendor lock-in:** _TODO: Fill this out_
-* **Asset serving:** _TODO: Fill this out_
+* **Local storage capacity:** ✅ Same as Electron.
+* **Ease of development/releases:** ✅ This saves literally decades of development — Jambi would get to build upon the entirety of the Atom ecosystem.  **This is the clincher.**
+* **Vendor lock-in:** ⛔️ This option effectively locks us in to a native app solution forever.  This does go against the dream of having a full game development solution in the browser, but the tradeoffs are justified.
+* **Asset serving:** ✅ Same as Electron.
 
 ### Verdict
 
-~[Electron](https://electron.atom.io/) wins; even if by default because it's the only viable option! 🙌~
-
-Update: Electron is great, but we might be able to speed things up quite a bit by implementing Jambi as an Atom plugin.  More research to come!
+Jambi will be implemented as an Atom plugin-based IDE! 🙌
