@@ -14,4 +14,4 @@ The fourth step involves creating "rich" authoring tools implemented at IDE modu
 
 ***
 
-The ultimate goal of Jambi is to provide an open source alternative to [RPG Maker](https://en.wikipedia.org/wiki/RPG_Maker).  Building upon the systems developed as a result of the previous steps, Jambi should facilitate end-to-end development and publishing of high-quality JRPG video games.
+The ultimate goal of Jambi is to provide an open source alternative to [RPG Maker](https://en.wikipedia.org/wiki/RPG_Maker).  Jambi should facilitate end-to-end development and publishing of high-quality JRPG video games.
