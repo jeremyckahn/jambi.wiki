@@ -8,10 +8,6 @@
 * [Awesome Electron](https://github.com/sindresorhus/awesome-electron)
 * [nativefier](https://github.com/jiahaog/nativefier)
 
-## React
-
-* [react-mosaic](https://github.com/palantir/react-mosaic)
-
 ## IDEs/prior art
 
 * [web-maker](https://github.com/chinchang/web-maker)
