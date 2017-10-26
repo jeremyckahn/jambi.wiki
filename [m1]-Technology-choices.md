@@ -10,7 +10,7 @@
 
 ## Target platform
 
-[Jambi will be an Electron app](https://github.com/jeremyckahn/jambi/wiki/Target-platform-research#verdict-1).
+[Jambi will be built on Atom](https://github.com/jeremyckahn/jambi/wiki/Target-platform-research#verdict-1).
 
 ## CSS organization
 
