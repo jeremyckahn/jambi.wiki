@@ -3,6 +3,10 @@
 * [Phaser Sandbox](https://phaser.io/sandbox)
 * [Awesome Phaser](https://github.com/Raiper34/awesome-phaser)
 
+## Atom
+
+* [Building your first Atom plugin](https://github.com/blog/2231-building-your-first-atom-plugin)
+
 ## Electron
 
 * [Awesome Electron](https://github.com/sindresorhus/awesome-electron)
