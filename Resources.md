@@ -8,6 +8,7 @@
 * [Building your first Atom plugin](https://github.com/blog/2231-building-your-first-atom-plugin)
 * [Atom docs](https://atom.io/docs)
 * [Nuclide](https://github.com/facebook/nuclide)
+* [Awesome Atom](https://github.com/mehcode/awesome-atom)
 
 ## Electron
 
