@@ -9,6 +9,7 @@
 * [Atom docs](https://atom.io/docs)
 * [Nuclide](https://github.com/facebook/nuclide)
 * [Awesome Atom](https://github.com/mehcode/awesome-atom)
+* [Atom IDE](https://ide.atom.io/)
 
 ## Electron
 
@@ -22,6 +23,10 @@
 * [Phaser Editor](https://github.com/boniatillo-com/PhaserEditor)
 * [Godot Engine](https://godotengine.org/)
 * [EasyRPG](https://easyrpg.org/)
+
+## CSS tooling
+
+* [styled-jsx](https://github.com/zeit/styled-jsx)
 
 ## Relevant/interesting open source art resources
 
