@@ -3,6 +3,7 @@
 * [Phaser Sandbox](https://phaser.io/sandbox)
 * [Awesome Phaser](https://github.com/Raiper34/awesome-phaser)
 * [phaser-es6-webpack](https://github.com/lean/phaser-es6-webpack)
+* [phaser-runtime](https://github.com/samuelnovaes/phaser-runtime)
 
 ## Atom
 
